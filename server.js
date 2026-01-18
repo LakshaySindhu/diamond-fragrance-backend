@@ -141,6 +141,19 @@ const optionalAuth = (req, res, next) => {
   next();
 };
 
+
+/* ======================
+   Health Check Route
+====================== */
+app.get("/", (req, res) => {
+  res.json({ 
+    message: "Diamond Fragrance Backend API is running",
+    status: "✅ Online",
+    version: "1.0.0"
+  });
+});
+
+
 /* ======================
    REGISTER
 ====================== */
